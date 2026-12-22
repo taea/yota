@@ -198,10 +198,10 @@ def layout(title:, body:, path: "/", description: SITE_DESC, og_type: "website",
     <meta property="og:type" content="#{og_type}">
     <meta property="og:url" content="#{SITE_URL}#{path}">
     <meta property="og:image" content="#{SITE_URL}/assets/ogp.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="吹き出しでしゃべるドット絵のサワガニと「カニ秘書との与太話」の文字">
-    <meta name="twitter:card" content="summary_large_image">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="吹き出しでしゃべるドット絵のサワガニ">
+    <meta name="twitter:card" content="summary">
     <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
     <link rel="alternate" type="application/rss+xml" title="#{SITE_TITLE}" href="/feed.xml">
     #{%(<link rel="alternate" type="text/markdown" href="#{markdown}">) if markdown}
